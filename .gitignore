@@ -1,0 +1,47 @@
+.DS_Store
+
+# Databricks CLI local state created during validation, at any depth
+.databricks/
+
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# Model and Hugging Face caches
+.cache/
+.huggingface/
+huggingface/
+model-cache/
+models/
+*.safetensors
+*.gguf
+
+# Rendered, environment-specific configuration
+rendered/
+*.rendered.yaml
+*.rendered.yml
+/qwen3vl-32b-fp8-h100-prestaged.yaml
+
+# Runtime output
+results/
+*.log
+*_executed.ipynb
+/result.json
+/run.json
+/task-output.json
+/evidence/
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+credentials*
+secrets*
+*.pem
+*.key
+.netrc

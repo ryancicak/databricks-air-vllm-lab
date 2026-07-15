@@ -1,0 +1,85 @@
+experiment_name: databricks-qwen3vl-32b-generic-zero-egress
+mlflow_run_name: qwen3vl-32b-fp8__vllm-v0-25-0__1xH100__generic-databricks
+
+environment:
+  docker_image:
+    url: vllm/vllm-openai:v0.25.0
+
+compute:
+  num_accelerators: 1
+  accelerator_type: GPU_1xH100
+
+code_source:
+  type: snapshot
+  snapshot:
+    root_path: "__ABSOLUTE_CODE_ROOT__"
+    include_paths:
+      - runtime/qwen3vl_32b_databricks_test.py
+      - runtime/model-manifest-qwen3vl-32b-fp8.json
+
+env_variables:
+  VLLM_NO_USAGE_STATS: "1"
+  VLLM_ENABLE_V1_MULTIPROCESSING: "0"
+  PYTHONUNBUFFERED: "1"
+  HF_HOME: /tmp/huggingface
+  TEST_RESULT_DIR: "__RESULT_DIR__"
+  TEST_MODEL_DIR: "__MODEL_DIR__"
+  TEST_BLOCKED_PROBE_URL: https://example.com
+
+command: |-
+  set -euo pipefail
+  umask 077
+  export HF_HUB_OFFLINE='1'
+  export TRANSFORMERS_OFFLINE='1'
+  export VLLM_WORKER_MULTIPROC_METHOD=spawn
+  export VLLM_PLUGINS=''
+  export VLLM_LOGGING_LEVEL=INFO
+  export CUDA_MODULE_LOADING=LAZY
+  export TOKENIZERS_PARALLELISM=false
+  echo 'DATABRICKS_32B_STAGE=shell_started'
+  mkdir -p "$TEST_RESULT_DIR" /tmp/no-cv2
+  printf '%s\n' 'raise ImportError("OpenCV disabled for this text-only test")' > /tmp/no-cv2/cv2.py
+  export PYTHONPATH="/tmp/no-cv2${PYTHONPATH:+:$PYTHONPATH}"
+  cd "$CODE_SOURCE_PATH"
+  nvidia-smi --query-gpu=name,driver_version,memory.total,compute_cap --format=csv,noheader
+  DRIVER_LOG="$TEST_RESULT_DIR/${MLFLOW_RUN_ID}_qwen3vl_32b_driver.log"
+  LOCAL_DRIVER_LOG="/tmp/${MLFLOW_RUN_ID}_qwen3vl_32b_driver.log"
+  SUMMARY_FILE="$TEST_RESULT_DIR/${MLFLOW_RUN_ID}_qwen3vl_32b_human_summary.txt"
+  cleanup_local_driver_log() {
+    if [[ -n "${HEARTBEAT_PID:-}" ]]; then
+      kill "$HEARTBEAT_PID" 2>/dev/null || true
+      wait "$HEARTBEAT_PID" 2>/dev/null || true
+    fi
+    rm -f "$LOCAL_DRIVER_LOG"
+  }
+  trap cleanup_local_driver_log EXIT
+  python3 runtime/qwen3vl_32b_databricks_test.py >"$LOCAL_DRIVER_LOG" 2>&1 &
+  DRIVER_PID=$!
+  (
+    while kill -0 "$DRIVER_PID" 2>/dev/null; do
+      echo 'DATABRICKS_32B_STAGE=runtime_active'
+      sleep 20
+    done
+  ) &
+  HEARTBEAT_PID=$!
+  set +e
+  wait "$DRIVER_PID"
+  status=$?
+  set -e
+  kill "$HEARTBEAT_PID" 2>/dev/null || true
+  wait "$HEARTBEAT_PID" 2>/dev/null || true
+  HEARTBEAT_PID=''
+  if [[ "$status" -eq 0 ]]; then
+    cp "$LOCAL_DRIVER_LOG" "$DRIVER_LOG"
+    cat "$SUMMARY_FILE"
+  else
+    cp "$LOCAL_DRIVER_LOG" "$DRIVER_LOG" || true
+    echo 'AIR H100 RESULT'
+    echo 'STATUS: FAILED'
+    echo 'DETAILS: SAVED TO THE DURABLE UNITY CATALOG DRIVER LOG'
+    exit "$status"
+  fi
+  echo 'DATABRICKS_32B_STAGE=complete'
+
+max_retries: 0
+timeout_minutes: 20
