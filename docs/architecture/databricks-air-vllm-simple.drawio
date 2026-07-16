@@ -20,7 +20,7 @@
     <mxCell id="text_106" value="ONE-TIME SETUP" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#FF5D47;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_104">
       <mxGeometry x="30" y="22" width="230" height="18" as="geometry"/>
     </mxCell>
-    <mxCell id="text_107" value="Choose either route" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=18;fontColor=#F4F7FB;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_104">
+    <mxCell id="text_107" value="Stage model + register image" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=18;fontColor=#F4F7FB;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_104">
       <mxGeometry x="30" y="48" width="420" height="24" as="geometry"/>
     </mxCell>
     <mxCell id="text_108" value="EVERY RUN · ONE SUBMISSION" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#39B9EE;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_105">
@@ -95,7 +95,7 @@
     <mxCell id="text_131" value="1 x H100" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=36;fontColor=#39B9EE;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_126">
       <mxGeometry x="26" y="126" width="328" height="56" as="geometry"/>
     </mxCell>
-    <mxCell id="text_132" value="vLLM image + pinned UC model" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=14;fontColor=#98A9BD;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_126">
+    <mxCell id="text_132" value="AIR-mirrored vLLM image + pinned UC model" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=14;fontColor=#98A9BD;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_126">
       <mxGeometry x="26" y="194" width="328" height="22" as="geometry"/>
     </mxCell>
     <mxCell id="icon_133" value="" style="shape=image;aspect=fixed;image=data:image/svg+xml,%3Csvg%20fill%3D%22%232496ED%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EDocker%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.983%2011.078h2.119a.186.186%200%2000.186-.185V9.006a.186.186%200%2000-.186-.186h-2.119a.185.185%200%2000-.185.185v1.888c0%20.102.083.185.185.185m-2.954-5.43h2.118a.186.186%200%2000.186-.186V3.574a.186.186%200%2000-.186-.185h-2.118a.185.185%200%2000-.185.185v1.888c0%20.102.082.185.185.185m0%202.716h2.118a.187.187%200%2000.186-.186V6.29a.186.186%200%2000-.186-.185h-2.118a.185.185%200%2000-.185.185v1.887c0%20.102.082.185.185.186m-2.93%200h2.12a.186.186%200%2000.184-.186V6.29a.185.185%200%2000-.185-.185H8.1a.185.185%200%2000-.185.185v1.887c0%20.102.083.185.185.186m-2.964%200h2.119a.186.186%200%2000.185-.186V6.29a.185.185%200%2000-.185-.185H5.136a.186.186%200%2000-.186.185v1.887c0%20.102.084.185.186.186m5.893%202.715h2.118a.186.186%200%2000.186-.185V9.006a.186.186%200%2000-.186-.186h-2.118a.185.185%200%2000-.185.185v1.888c0%20.102.082.185.185.185m-2.93%200h2.12a.185.185%200%2000.184-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.185.185%200%2000-.184.185v1.888c0%20.102.083.185.185.185m-2.964%200h2.119a.185.185%200%2000.185-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.186.186%200%2000-.186.186v1.887c0%20.102.084.185.186.185m-2.92%200h2.12a.185.185%200%2000.184-.185V9.006a.185.185%200%2000-.184-.186h-2.12a.185.185%200%2000-.184.185v1.888c0%20.102.082.185.185.185M23.763%209.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612%201.43-.23.97-.09%201.882.403%202.661-.595.332-1.55.413-1.744.42H.751a.751.751%200%2000-.75.748%2011.376%2011.376%200%2000.692%204.062c.545%201.428%201.355%202.48%202.41%203.124%201.18.723%203.1%201.137%205.275%201.137.983.003%201.963-.086%202.93-.266a12.248%2012.248%200%20003.823-1.389c.98-.567%201.86-1.288%202.61-2.136%201.252-1.418%201.998-2.997%202.553-4.4h.221c1.372%200%202.215-.549%202.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z%22%2F%3E%3C%2Fsvg%3E" vertex="1" parent="box_126">
@@ -137,7 +137,7 @@
     <mxCell id="text_145" value="H100 proof + answers" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#98A9BD;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_141">
       <mxGeometry x="20" y="162" width="100" height="18" as="geometry"/>
     </mxCell>
-    <mxCell id="pill_146" value="TASK 1: 0 public-internet destinations · UC only   |   TASK 2: validate + display" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;shadow=0;fillColor=#0F1928;strokeColor=#236C68;strokeWidth=1;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#38C5AF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="box_105">
+    <mxCell id="pill_146" value="TASK 1: no public internet · registered image + UC model   |   TASK 2: validate + display" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;shadow=0;fillColor=#0F1928;strokeColor=#236C68;strokeWidth=1;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#38C5AF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="box_105">
       <mxGeometry x="38" y="435" width="797" height="42" as="geometry"/>
     </mxCell>
     <mxCell id="e_147" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;strokeColor=#23799D;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#546E7A;strokeWidth=2.0;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.38;entryDx=0;entryDy=0;" edge="1" parent="1" source="box_110" target="box_121">
@@ -155,7 +155,37 @@
     <mxCell id="e_151" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;strokeColor=#23799D;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#546E7A;strokeWidth=2.0;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="box_136" target="box_141">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
-    <mxCell id="text_152" value="EXECUTIVE ARCHITECTURE  |  v1.1  |  2026-07-15  |  databricks-air-vllm-lab" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#687B93;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+    <mxCell id="box_153" value="" style="rounded=1;whiteSpace=wrap;html=1;shadow=0;arcSize=14;fillColor=#111D2E;strokeColor=#273950;strokeWidth=1;" vertex="1" parent="box_104">
+      <mxGeometry x="40" y="405" width="230" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_154" value="IMAGE SOURCE" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=10;fontColor=#39B9EE;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_153">
+      <mxGeometry x="18" y="7" width="194" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_155" value="Docker Hub" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=16;fontColor=#F4F7FB;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_153">
+      <mxGeometry x="18" y="24" width="194" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_156" value="vllm/vllm-openai:v0.25.0" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=10;fontColor=#98A9BD;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_153">
+      <mxGeometry x="18" y="48" width="200" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="box_157" value="" style="rounded=1;whiteSpace=wrap;html=1;shadow=0;arcSize=14;fillColor=#122237;strokeColor=#23799D;strokeWidth=1.3;" vertex="1" parent="box_104">
+      <mxGeometry x="342" y="405" width="205" height="70" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_158" value="REGISTER ONCE" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=10;fontColor=#FF5D47;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_157">
+      <mxGeometry x="18" y="7" width="169" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_159" value="AIR image mirror" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=16;fontColor=#F4F7FB;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_157">
+      <mxGeometry x="18" y="24" width="169" height="22" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_160" value="Platform-managed · not UC" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=10;fontColor=#98A9BD;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="box_157">
+      <mxGeometry x="18" y="48" width="169" height="14" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_161" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;strokeColor=#23799D;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#546E7A;strokeWidth=2.0;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="box_153" target="box_157">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_162" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;strokeColor=#23799D;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#546E7A;strokeWidth=2.0;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.84;entryDx=0;entryDy=0;" edge="1" parent="1" source="box_157" target="box_126">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="text_152" value="EXECUTIVE ARCHITECTURE  |  v1.2  |  2026-07-16  |  databricks-air-vllm-lab" style="text;html=1;whiteSpace=wrap;overflow=hidden;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Inter,Helvetica,Arial;fontSize=11;fontColor=#687B93;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
       <mxGeometry x="70" y="718" width="800" height="18" as="geometry"/>
     </mxCell>
   </root>
